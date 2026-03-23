@@ -1,0 +1,98 @@
+/* 1️⃣ Body و Header */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0f172a;
+    color: white;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+header {
+    background-color: #1e293b;
+    padding: 40px 20px;
+}
+
+header h1 {
+    color: #38bdf8;
+    font-size: 3em;
+    margin: 0;
+}
+
+header p.intro {
+    font-size: 1.2em;
+    color: #f1f5f9;
+    margin-top: 10px;
+}
+
+/* 2️⃣ H2, UL, LI */
+h2 {
+    color: #22c55e;
+    margin-top: 40px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background-color: #1e293b;
+    margin: 10px auto;
+    padding: 15px;
+    border-radius: 10px;
+    width: 60%;
+    transition: transform 0.3s;
+}
+
+li:hover {
+    transform: scale(1.05);
+    background-color: #334155;
+}
+
+/* 3️⃣ صورة الشخصية */
+.profile-pic {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 3px solid #38bdf8;
+    margin-bottom: 20px;
+}
+
+/* 4️⃣ Formulaire */
+#contact-form input, #contact-form textarea {
+    width: 60%;
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 5px;
+    border: none;
+}
+
+#contact-form button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: #22c55e;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#contact-form button:hover {
+    background-color: #16a34a;
+}
+
+/* 5️⃣ Responsive design - آخر الملف */
+@media only screen and (max-width: 768px) {
+    li, #contact-form input, #contact-form textarea {
+        width: 90%;
+    }
+
+    header h1 {
+        font-size: 2em;
+    }
+
+    header p.intro {
+        font-size: 1em;
+    }
+}
